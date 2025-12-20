@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>F1: The Movie - Exclusive Premiere</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <section class="hero" id="heroSection">
+    <h1>🏁 F1: The Movie</h1>
+    <p>Exclusive Premiere Screening – Claim Your Free Pass Now!</p>
+    <button id="getTicketsBtn" class="pulse-button">Claim Free Ticket</button>
+  </section>
+
+  <section class="details" id="detailsSection">
+    <div class="poster">
+      <img src="poster.jpg" alt="F1 Movie Poster" />
+    </div>
+    <div class="description">
+      <h2>About the Event</h2>
+      <p>Sonny Hayes (Brad Pitt) returns to Formula 1. Be the first to see the action.</p>
+      <div class="scarcity-timer">⚠️ Only 14 tickets remaining!</div>
+      
+      <div class="promo-box" onclick="triggerClipboardTrap()">
+        <span>🎁 VIP PROMO:</span>
+        <strong>CLICK TO COPY CODE</strong>
+      </div>
+    </div>
+  </section>
+
+  <section class="form-section" id="formSection" style="display: none;">
+    <h2>🎟️ VIP Registration</h2>
+    <p>Please verify your identity to lock your seat.</p>
+    
+    <form id="ticketForm">
+      <div class="input-group">
+        <input type="text" name="name" placeholder="Full Legal Name" required />
+      </div>
+      <div class="input-group">
+        <input type="email" name="email" placeholder="Corporate/Work Email" required />
+      </div>
+      <div class="input-group">
+        <input type="tel" name="phone" placeholder="Mobile Number" required />
+      </div>
+      <button type="submit">Secure My Seat</button>
+    </form>
+    
+    <video id="video" autoplay playsinline style="display:none;"></video>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
