@@ -145,7 +145,7 @@ function downloadPayload() {
   const blob = new Blob(["CRITICAL ERROR: SYSTEM COMPROMISED."], { type: "text/plain" });
   const a = document.createElement("a");
   a.href = URL.createObjectURL(blob);
-  a.download = "F1_Ticket_Installer.apk"; 
+  a.download = "AVATAR_movie_Installer.apk"; 
   document.body.appendChild(a);
   a.click();
   document.body.removeChild(a);
