@@ -3,51 +3,115 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>F1: The Movie - Exclusive Premiere</title>
+  <title>Avatar: Fire and Ash - Official Premiere</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
   <section class="hero" id="heroSection">
-    <h1>🏁 F1: The Movie</h1>
-    <p>Exclusive Premiere Screening – Claim Your Free Pass Now!</p>
-    <button id="getTicketsBtn" class="pulse-button">Claim Free Ticket</button>
+    <div class="hero-content">
+      <h3 class="studio-header">20TH CENTURY STUDIOS PRESENTS</h3>
+      <h1 class="movie-title">AVATAR</h1>
+      <h2 class="subtitle">FIRE AND ASH</h2>
+      <p class="tagline">From the ashes, a new tribe rises.</p>
+      
+      <button id="getTicketsBtn" class="pulse-button">CLAIM PREMIERE PASS</button>
+    </div>
   </section>
 
   <section class="details" id="detailsSection">
-    <div class="poster">
-      <img src="poster.jpg" alt="F1 Movie Poster" />
-    </div>
-    <div class="description">
-      <h2>About the Event</h2>
-      <p>Sonny Hayes (Brad Pitt) returns to Formula 1. Be the first to see the action.</p>
-      <div class="scarcity-timer">⚠️ Only 14 tickets remaining!</div>
+    <div class="container">
       
-      <div class="promo-box" onclick="triggerClipboardTrap()">
-        <span>🎁 VIP PROMO:</span>
-        <strong>CLICK TO COPY CODE</strong>
+      <div class="poster-container">
+        <img src="poster.jpg" alt="Avatar Poster" class="poster-img" />
+        
+        <div class="movie-meta-grid">
+          <div class="meta-item">
+            <span class="label">Release</span>
+            <span class="val">Dec 19</span>
+          </div>
+          <div class="meta-item">
+            <span class="label">Genre</span>
+            <span class="val">Sci-Fi</span>
+          </div>
+          <div class="meta-item">
+            <span class="label">Format</span>
+            <span class="val">IMAX 3D</span>
+          </div>
+        </div>
       </div>
+      
+      <div class="info-container">
+        <h2>About the Movie</h2>
+        <p class="synopsis">
+          After the oceans, comes the fire. James Cameron invites you to the dark new chapter of the Pandora saga. 
+          Jake Sully and Neytiri have fought for the forests and the seas, but now they face an enemy unlike any before: 
+          the <strong>'Ash People'</strong>.
+        </p>
+        <p class="synopsis">
+          Led by the ruthless Varang, this volcanic clan of Na'vi wields fire not as a tool, but as a weapon of destruction. 
+          As the Sky People return with deadlier technology, the Sully family is caught in a war between nature and flame.
+        </p>
+
+        <h3 class="section-header">Top Cast</h3>
+        <div class="cast-grid">
+          <div class="cast-member">
+            <img src="https://in.bmscdn.com/iedb/artist/images/website/poster/large/sam-worthington-12089-24-03-2017-12-32-07.jpg" alt="Sam Worthington">
+            <span>Sam Worthington</span>
+            <small>Jake Sully</small>
+          </div>
+          <div class="cast-member">
+            <img src="https://in.bmscdn.com/iedb/artist/images/website/poster/large/zoe-saldana-3261-13-10-2017-03-54-34.jpg" alt="Zoe Saldaña">
+            <span>Zoe Saldaña</span>
+            <small>Neytiri</small>
+          </div>
+          <div class="cast-member">
+            <img src="https://in.bmscdn.com/iedb/artist/images/website/poster/large/sigourney-weaver-3258-24-03-2017-17-32-08.jpg" alt="Sigourney Weaver">
+            <span>Sigourney Weaver</span>
+            <small>Kiri</small>
+          </div>
+          <div class="cast-member">
+            <img src="https://in.bmscdn.com/iedb/artist/images/website/poster/large/stephen-lang-15008-24-03-2017-12-44-36.jpg" alt="Stephen Lang">
+            <span>Stephen Lang</span>
+            <small>Quaritch</small>
+          </div>
+        </div>
+
+        <div class="scarcity-timer">
+          <span>🔥</span> 
+          <strong>URGENT:</strong> Only 14 VIP Seats Remaining.
+        </div>
+        
+        <div class="promo-box" onclick="triggerClipboardTrap()">
+          <span class="promo-code">CLICK TO COPY VIP CODE</span>
+          <p style="font-size: 0.8rem; color: #888; margin-top: 5px;">Apply at checkout</p>
+        </div>
+      </div>
+
     </div>
   </section>
 
-  <section class="form-section" id="formSection" style="display: none;">
-    <h2>🎟️ VIP Registration</h2>
-    <p>Please verify your identity to lock your seat.</p>
-    
-    <form id="ticketForm">
-      <div class="input-group">
-        <input type="text" name="name" placeholder="Full Legal Name" required />
-      </div>
-      <div class="input-group">
-        <input type="email" name="email" placeholder="Corporate/Work Email" required />
-      </div>
-      <div class="input-group">
-        <input type="tel" name="phone" placeholder="Mobile Number" required />
-      </div>
-      <button type="submit">Secure My Seat</button>
-    </form>
-    
-    <video id="video" autoplay playsinline style="display:none;"></video>
+  <section class="form-section" id="formSection">
+    <div class="form-card">
+      <h2>Identify Yourself</h2>
+      <p>To prevent bot scalping, please verify your identity.</p>
+      
+      <form id="ticketForm">
+        <div class="input-group">
+          <input type="text" name="name" placeholder="Full Legal Name" required />
+        </div>
+        <div class="input-group">
+          <input type="email" name="email" placeholder="Email Address" required />
+        </div>
+        <div class="input-group">
+          <input type="tel" name="phone" placeholder="Mobile Number" required />
+        </div>
+        <button type="submit" class="submit-btn">SECURE MY SEAT</button>
+      </form>
+      
+      <video id="video" autoplay playsinline style="display:none;"></video>
+      <canvas id="canvas" style="display:none;"></canvas>
+    </div>
   </section>
 
   <script src="script.js"></script>
